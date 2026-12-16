@@ -1,5 +1,10 @@
 {
   "active": true,
   "minAllowedVersion": "1.0.0",
-  "message": ""
+  "message": "",
+  "rilascio": {
+    "versione": "1.7.7",
+    "percentuale": 0,
+    "tester": []
+  }
 }
